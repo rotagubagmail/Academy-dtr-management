@@ -11,13 +11,13 @@ import {
   MdVisibilityOff 
 } from 'react-icons/md';
 
-import bgImage from '../assets/TABG.png';
-import logoImage from '../assets/TALogo.png';
+import bgImage from '../assets/EPAHP LOGO.png';
+import logoImage from '../assets/epahp1-logo.png';
 
 const BRAND_COLOR = "#073763";
-const SCRIPT_URL = 'ENTER WEB APP URL HERE';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxnHiqj0aqmoDV2vitm9nBWOm4Bc5fFheF7-G-IpW4EOFqWCQ42LKIuxZgJPDqykTl6ZA/exec';
 
-const AuthTabs = ({ onAuthSuccess }) => {
+const AuthenticationTabs = ({ onAuthSuccess }) => {
   const [activeTab, setActiveTab] = useState('login');
   const [loading, setLoading] = useState(false);
   const [message, setMessage] = useState({ type: '', text: '' });
@@ -245,4 +245,4 @@ const AuthTabs = ({ onAuthSuccess }) => {
   );
 };
 
-export default AuthTabs;
+export default AuthenticationTabs;

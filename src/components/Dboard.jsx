@@ -8,9 +8,9 @@ import {
   MdTableChart, MdPictureAsPdf, MdDescription 
 } from 'react-icons/md';
 
-const SCRIPT_URL = 'ENTER THE WEB APP URL HERE';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxnHiqj0aqmoDV2vitm9nBWOm4Bc5fFheF7-G-IpW4EOFqWCQ42LKIuxZgJPDqykTl6ZA/exec';
 
-const Dashboard = ({ user, onLogout }) => {
+const Dboard = ({ user, onLogout }) => {
   const [currentTime, setCurrentTime] = useState(new Date());
   const [loading, setLoading] = useState(false);
   const [refreshing, setRefreshing] = useState(false);
@@ -395,4 +395,4 @@ const ActionButton = ({ label, Icon, onClick, disabled, color }) => (
   </motion.button>
 );
 
-export default Dashboard;
+export default Dboard;
